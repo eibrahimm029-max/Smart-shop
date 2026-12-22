@@ -20,6 +20,9 @@ jobs:
           distribution: temurin
           java-version: "21"
 
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
@@ -34,5 +37,5 @@ jobs:
 EOF
 
 git add .github/workflows/android.yml
-git commit -m "CI: add GitHub Actions debug APK build"
+git commit -m "CI: fix valid Android workflow YAML"
 git push
